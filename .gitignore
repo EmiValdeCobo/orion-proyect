@@ -1,0 +1,35 @@
+# MCP config (contains API keys)
+mcp_config.json
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/venv/
+
+# Environment files
+.env
+.env.*
+*.env
+!.env-example
+frontend/.env.local
+backend/.env
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Docker
+pgdata/
+docker-compose.override.yml
+
+# Next.js
+.next/
+out/
+build/
